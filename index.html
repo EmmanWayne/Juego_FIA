@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Piedra, Papel o Tijeras</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="hero">
+        <p class="eyebrow">Juego divertido</p>
+        <h1>Piedra, Papel o Tijeras</h1>
+        <p class="subtitle">Elige una opción y compite contra la computadora.</p>
+      </header>
+
+      <section class="game-area">
+        <div class="player-card">
+          <h2>Tu turno</h2>
+          <div class="choices" role="group" aria-label="Opciones del jugador">
+            <button class="choice-btn" data-choice="rock" aria-label="Piedra">
+              <span class="emoji">🪨</span>
+              <span class="label">Piedra</span>
+            </button>
+            <button class="choice-btn" data-choice="paper" aria-label="Papel">
+              <span class="emoji">📄</span>
+              <span class="label">Papel</span>
+            </button>
+            <button class="choice-btn" data-choice="scissors" aria-label="Tijeras">
+              <span class="emoji">✂️</span>
+              <span class="label">Tijeras</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="vs-pill">VS</div>
+
+        <div class="computer-card">
+          <h2>Computadora</h2>
+          <div class="computer-choice" id="computerChoice">
+            <span class="emoji large" id="computerEmoji">❓</span>
+            <p id="computerLabel">Esperando tu elección...</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="status-card" aria-live="polite">
+        <div class="result" id="result">Elige una opción para empezar.</div>
+        <div class="scoreboard">
+          <div class="score-box">
+            <span class="score-value" id="playerScore">0</span>
+            <span class="score-label">Tú</span>
+          </div>
+          <div class="score-box">
+            <span class="score-value" id="computerScore">0</span>
+            <span class="score-label">PC</span>
+          </div>
+        </div>
+        <button class="reset-btn" id="resetBtn">Volver a empezar</button>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
